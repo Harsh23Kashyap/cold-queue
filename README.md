@@ -11,3 +11,5 @@ Source artifact: [COLA artifact branch](https://github.com/google-systems-resear
 Independent work by Harsh Kashyap. No affiliation or endorsement implied.
 
 The first platform attempt (`49696446326`) stopped before simulation because Ubuntu lacked `libtcmalloc_minimal.so.4`. Its failed report and logs are retained. The follow-up installs Ubuntu’s `libtcmalloc-minimal4t64` package and records the linked-library inventory; it does not change the simulator, fixture or scientific outcomes.
+
+The second attempt (`49696759263`) resolved the allocator but stopped before simulation for missing Protobuf and HDF5 shared libraries. Its `ldd` inventory identified all three remaining library files. The next environment correction installs their official Ubuntu runtime packages; the simulator checksum, request fixture and pass criteria remain unchanged.
