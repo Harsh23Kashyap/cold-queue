@@ -1,0 +1,35 @@
+name: Check frozen generator dependencies
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  environment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Install exact dependency versions
+        run: |
+          mkdir -p environment-evidence
+          python -m pip install -r requirements.lock > environment-evidence/install.txt 2>&1
+          python -m pip check > environment-evidence/check.txt
+          python -m pip freeze > environment-evidence/installed.lock
+      - name: Import pinned source without generating requests
+        run: |
+          git clone https://github.com/google-systems-research/cold-memory-model.git upstream
+          git -C upstream checkout c82e43ec01b447ff7b43205bbeb1674de0d5be17
+          cd upstream
+          python -c 'import synthesize_traces; print("Generator import passed; no requests generated")' > ../environment-evidence/import.txt 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: generator-environment-preflight
+          path: environment-evidence/
