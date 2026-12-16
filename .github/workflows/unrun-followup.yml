@@ -1,0 +1,53 @@
+name: One-time first execution of preparation-blocked profiles
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  profile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        profile: [tr7, tr8]
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Set up isolated runner environment
+        run: |
+          mkdir -p study-evidence/${{ matrix.profile }}-environment
+          sysctl vm.overcommit_memory vm.overcommit_ratio > study-evidence/${{ matrix.profile }}-environment/overcommit-before.txt
+          sudo sysctl -w vm.overcommit_memory=1
+          cat /proc/meminfo > study-evidence/${{ matrix.profile }}-environment/meminfo.txt
+          sudo apt-get -o Dir::Etc::sourcelist=sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- update
+          sudo apt-get -o Dir::Etc::sourcelist=sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- install --yes --no-install-recommends libtcmalloc-minimal4t64 libprotobuf32t64 libhdf5-103-1t64 libhdf5-cpp-103-1t64
+          python -m pip install -r requirements.lock
+          python -m pip check
+          python -m pip freeze > study-evidence/${{ matrix.profile }}-environment/installed.lock
+          git clone https://github.com/google-systems-research/cold-memory-model.git upstream
+          git -C upstream checkout c82e43ec01b447ff7b43205bbeb1674de0d5be17
+      - name: Check known-value fixtures without scientific workloads
+        run: |
+          mkdir -p qa
+          python check_rotation.py
+          python check_simulation_parser.py
+          python -m py_compile run_profile.py analyze_study.py
+      - name: Execute all twelve registered jobs for this profile once
+        run: python run_profile.py ${{ matrix.profile }}
+      - name: Preserve outputs including failed attempts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cold-queue-unrun-followup-${{ matrix.profile }}
+          retention-days: 90
+          compression-level: 0
+          path: study-evidence/

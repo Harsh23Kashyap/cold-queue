@@ -1,0 +1,21 @@
+{
+  "scope": "Only previously unrun scientific profiles; other8measurementsuninspected atfreeze",
+  "original_run": 49699129001,
+  "new_profiles": [
+    "tr7",
+    "tr8"
+  ],
+  "no_scientific_job_rerun": true,
+  "original_primary_remains_incomplete": true,
+  "files": {
+    "PROTOCOL.md": "3aa7c85f3976a2791689b37b49b8da80c53fe5fafcc54e739c8db181f5fb1c3a",
+    "STUDY_MANIFEST.json": "0aaeed84182ab6145d728c2bf1f76831cf21d98063c560f1d6908773d57d3d56",
+    "run_profile.py": "dee458bccf426ad633a189e62d90804e1a48a6d2483b79b6fc6be084f4439d7f",
+    "analyze_study.py": "0515bf405d3b4c15b1d4521a4a7640444589f93873ba204bfd6931d0b9ba2631",
+    "rotate_arrivals.py": "4555bb3acb0bce060e3de48893ba4a493e309b5cea6ccc6b96a14db4896ccec1",
+    "parse_simulation.py": "f6aa154c214b21dd95ebf1900724568a5b63b0006fc4deb05fc8214bd5430d22",
+    "requirements.lock": "6042a35c9858e1b7a1de67395335e629fe60dcce423bb8c3fe3d34d619362a6f",
+    "UNRUN_PROFILE_FOLLOWUP.md": "14eaabaec94405b98c4357dc66fa03aff9909692305c207ddfbd72cdd43a20e2",
+    ".github/workflows/unrun-followup.yml": "bc99d57d02ebf5d3d6e6d0db7c01e0cce09abd44077318306f5e229b2cf1030b"
+  }
+}
