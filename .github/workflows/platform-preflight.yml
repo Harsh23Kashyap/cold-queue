@@ -14,8 +14,8 @@ jobs:
           python-version: '3.11'
       - name: Install archived binary runtime dependency
         run: |
-          sudo apt-get update
-          sudo apt-get install --yes --no-install-recommends libtcmalloc-minimal4t64 libprotobuf32t64 libhdf5-103-1t64 libhdf5-cpp-103-1t64
+          sudo apt-get -o Dir::Etc::sourcelist=sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- update
+          sudo apt-get -o Dir::Etc::sourcelist=sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- install --yes --no-install-recommends libtcmalloc-minimal4t64 libprotobuf32t64 libhdf5-103-1t64 libhdf5-cpp-103-1t64
       - name: Obtain pinned public source
         run: |
           git clone https://github.com/google-systems-research/cold-memory-model.git upstream
