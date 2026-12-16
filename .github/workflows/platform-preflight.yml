@@ -12,6 +12,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Install archived binary runtime dependency
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends libtcmalloc-minimal4t64
       - name: Obtain pinned public source
         run: |
           git clone https://github.com/google-systems-research/cold-memory-model.git upstream

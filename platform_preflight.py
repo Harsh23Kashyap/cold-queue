@@ -11,6 +11,8 @@ with urllib.request.urlopen(entry['links']['self'],timeout=120) as response:bina
 expected='e1890b15120db4eca7ce05b627dc8f4c88bb84f6c03ff4051ac4342986fd6339'
 assert hashlib.sha256(binary.read_bytes()).hexdigest()==expected
 binary.chmod(0o755)
+with (out/'linked-libraries.txt').open('w') as linked:
+ subprocess.run(['ldd',str(binary)],stdout=linked,stderr=subprocess.STDOUT,check=False)
 source=R/'upstream';head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=source,text=True).strip()
 assert head=='c82e43ec01b447ff7b43205bbeb1674de0d5be17'
 config=source/'ae_reproduce_scripts/gem5_sim_config.py'

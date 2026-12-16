@@ -9,3 +9,5 @@ The intended study will hold memory requests and the inter-arrival-gap multiset 
 Source artifact: [COLA artifact branch](https://github.com/google-systems-research/cold-memory-model/tree/c82e43ec01b447ff7b43205bbeb1674de0d5be17), [archived release](https://doi.org/10.5281/zenodo.22137537). Source and simulator licenses remain with their authors; the workflow downloads them from those sources and retains their original notices. No downloaded paper or private execution history is included here.
 
 Independent work by Harsh Kashyap. No affiliation or endorsement implied.
+
+The first platform attempt (`49696446326`) stopped before simulation because Ubuntu lacked `libtcmalloc_minimal.so.4`. Its failed report and logs are retained. The follow-up installs Ubuntu’s `libtcmalloc-minimal4t64` package and records the linked-library inventory; it does not change the simulator, fixture or scientific outcomes.
