@@ -1,0 +1,11 @@
+# Cold Queue
+
+Work in progress: a matched-arrival-order diagnostic related to *Rethinking Compression for CXL Memory Expanders at Hyperscale*, by Haneul Park, Grant Ayers, Nam Sung Kim, Philip Levis and Brian Morris ([paper](https://sing.stanford.edu/site/assets/publications/park-micro26.pdf)).
+
+The first workflow is a **platform preflight only**. It checks whether the authors’ archived x86-64 Linux gem5 binary can execute its published trace-cache configuration on an Ubuntu runner. Twelve authored requests are a compatibility fixture, not experimental evidence of any performance gain.
+
+The intended study will hold memory requests and the inter-arrival-gap multiset fixed while changing their alignment. The scientific protocol, full inputs and comparisons will be frozen before measurements. No study result or deployed application is claimed at this stage. Raw private fleet traces are unavailable.
+
+Source artifact: [COLA artifact branch](https://github.com/google-systems-research/cold-memory-model/tree/c82e43ec01b447ff7b43205bbeb1674de0d5be17), [archived release](https://doi.org/10.5281/zenodo.22137537). Source and simulator licenses remain with their authors; the workflow downloads them from those sources and retains their original notices. No downloaded paper or private execution history is included here.
+
+Independent work by Harsh Kashyap. No affiliation or endorsement implied.

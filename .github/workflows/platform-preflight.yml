@@ -1,0 +1,28 @@
+name: Check archived simulator compatibility
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compatibility:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Obtain pinned public source
+        run: |
+          git clone https://github.com/google-systems-research/cold-memory-model.git upstream
+          git -C upstream checkout c82e43ec01b447ff7b43205bbeb1674de0d5be17
+      - name: Check binary and twelve authored requests
+        run: python platform_preflight.py
+      - name: Preserve first attempt including failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: simulator-platform-preflight
+          path: |
+            platform-evidence/**
+            !platform-evidence/gem5.opt
