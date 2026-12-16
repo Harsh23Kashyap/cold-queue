@@ -1,0 +1,133 @@
+{
+  "paper": "Rethinking Compression for CXL Memory Expanders at Hyperscale",
+  "authors": [
+    "Haneul Park",
+    "Grant Ayers",
+    "Nam Sung Kim",
+    "Philip Levis",
+    "Brian Morris"
+  ],
+  "url": "https://sing.stanford.edu/site/assets/publications/park-micro26.pdf",
+  "pdf_sha256": "e7292a64121371058f47af6a03456d8803440d01917a18958b1f15cf61973ccc",
+  "pages": 15,
+  "layout_lines": 1076,
+  "text_read_ranges": [
+    [
+      1,
+      245
+    ],
+    [
+      246,
+      515
+    ],
+    [
+      516,
+      790
+    ],
+    [
+      791,
+      900
+    ],
+    [
+      900,
+      1076
+    ]
+  ],
+  "all_text_read": true,
+  "figures": 18,
+  "tables": 3,
+  "visual_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "visual_paths": [
+    "qa/paper-02.png",
+    "qa/paper-03.png",
+    "qa/paper-04.png",
+    "qa/paper-05.png",
+    "qa/paper-06.png",
+    "qa/paper-07.png",
+    "qa/paper-08.png",
+    "qa/paper-09.png",
+    "qa/paper-10.png",
+    "qa/paper-11.png",
+    "qa/paper-12.png"
+  ],
+  "upstream_main": "92101a501c5e8e4f63b9fb40b028ca859afc9ba8",
+  "upstream_artifact": "c82e43ec01b447ff7b43205bbeb1674de0d5be17",
+  "upstream_license": "Apache-2.0",
+  "source_read_complete": [
+    "synthesis.py469lines",
+    "locality.py375lines",
+    "file_io.py228lines",
+    "README.md",
+    "ARTIFACT_EVALUATION_INSTRUCTIONS.md",
+    "gem5_sim_config.py37lines",
+    "gem5binaryBINARY_NOTICE/CHECKSUMS",
+    "synthesize_traces.py full917lines; missing901\u2013917 tail explicitly completed2026-12-16"
+  ],
+  "source_read_partial": [
+    "_gem5_experiments.py1\u2013245/402\u2013570; other driver parts unread",
+    "reduction.py115\u2013207/263\u2013297 helper models read; fitting/ILP implementations not fully read",
+    "_gem5_experiments.py246\u2013325/570\u2013652 additionally read for statistics/completion; originalfleet>=99.99% gate retained as source fact, final study policy not yet frozen"
+  ],
+  "private_fleet_unavailable": true,
+  "zenodo_doi": "10.5281/zenodo.22137537",
+  "zenodo_archive_md5_verified": "df89dee564e5f1fe29169ffe9cad4256",
+  "raw_benchmark_trace_files_in_archive": false,
+  "mac_runtime": "ARMmacOS; Docker client exists but daemon absent, x86Linuxbinary cannot execute directly here. NativeCXLhardware unclaimed.",
+  "planned_extension": "Matched arrival-order stress: same requests/addresses/compressibility and gap multiset, fixed cyclic gap rotation; actual pinned gem5 simulation after cloud preflight and prospective freeze. No outcomes or full simulation yet.",
+  "ten_reduced_profiles_distinct": true,
+  "published_profile_pages_range": [
+    24438,
+    372956
+  ],
+  "platform_attempts": [
+    {
+      "run": 49696446326,
+      "state": "failed_before_simulation",
+      "reason": "Missing libtcmalloc_minimal.so.4",
+      "evidence": "qa/platform-first/report.json"
+    },
+    {
+      "run": 49696759263,
+      "state": "failed_before_simulation",
+      "reason": "ldd identifies libprotobuf.so.32 and libhdf5_serial{,_cpp}.so.103 missing",
+      "evidence": "qa/platform-second/linked-libraries.txt"
+    },
+    {
+      "run": 49697125366,
+      "state": "failed_before_simulation",
+      "reason": "Published 64 GiB simulated range could not mmap on Ubuntu runner",
+      "evidence": "qa/platform-third/report.json"
+    },
+    {
+      "run": 49697817889,
+      "state": "failed_before_fixture",
+      "change": "Disposable runner memory overcommit enabled; hardware, binary and fixture unchanged",
+      "reason": "Unrelated Microsoft APT repository HTTP403 stopped dependency setup",
+      "evidence": "qa/platform-fourth/failed-job.log",
+      "artifact": "none produced"
+    },
+    {
+      "run": 49698016310,
+      "state": "passed_compatibility_only",
+      "change": "Only existing signed Ubuntu sources used; no signature bypass; unchanged sparse memory policy and fixture",
+      "evidence": "qa/platform-fifth/report.json",
+      "completed_requests": 12,
+      "returncode": 0
+    }
+  ],
+  "local_dependencies": "requirements-local.lock; pipcheck passed; no scientific generation executed",
+  "platform_supported": "Pinned x86Linux gem5 completed12 authored requests on Ubuntu24.04 with archivedlibrarypackages and vm.overcommit_memory=1; fullworkloadresourcefeasibilitynotproven",
+  "parser_preflight": "PARSER_PREFLIGHT.json; hand-derived3rows and actual12rowcompatibilityreport independently parsed, zero latency retained"
+}

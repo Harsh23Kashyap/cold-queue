@@ -1,25 +1,43 @@
 # Cold Queue
 
-Work in progress: a matched-arrival-order diagnostic related to *Rethinking Compression for CXL Memory Expanders at Hyperscale*, by Haneul Park, Grant Ayers, Nam Sung Kim, Philip Levis and Brian Morris ([paper](https://sing.stanford.edu/site/assets/publications/park-micro26.pdf)).
+A completion-sensitive timing audit of CXL compression simulation, with a saved-job review desk and a separate local gap-rotation lab.
 
-The first workflow is a **platform preflight only**. It checks whether the authors’ archived x86-64 Linux gem5 binary can execute its published trace-cache configuration on an Ubuntu runner. Twelve authored requests are a compatibility fixture, not experimental evidence of any performance gain.
+[Interactive review](https://harsh23kashyap.github.io/cold-queue/) · [Original protocol](PROTOCOL.md) · [Unrun-only follow-up](UNRUN_PROFILE_FOLLOWUP.md) · [Findings](FINDINGS.md)
 
-The intended study will hold memory requests and the inter-arrival-gap multiset fixed while changing their alignment. The scientific protocol, full inputs and comparisons will be frozen before measurements. No study result or deployed application is claimed at this stage. Raw private fleet traces are unavailable.
+**Both strict primaries are incomplete.** The original attempt qualified five of ten profiles. A separately frozen follow-up ran only the previously unexecuted tr7/tr8 profiles and raised the labelled secondary collection to seven of ten. tr3/tr4/tr6 still omit expected latency rows. There is no survivor-average primary mean or bootstrap interval.
 
-Source artifact: [COLA artifact branch](https://github.com/google-systems-research/cold-memory-model/tree/c82e43ec01b447ff7b43205bbeb1674de0d5be17), [archived release](https://doi.org/10.5281/zenodo.22137537). Source and simulator licenses remain with their authors; the workflow downloads them from those sources and retains their original notices. No downloaded paper or private execution history is included here.
+All 120 saved jobs in the combined labelled secondary collection meet the source-style 99.99% descriptive completion flag. They are missing 164 latency rows in total. The flag does not meet this audit’s registered all-request gate. Means, P95/P99, zero-latency counts and traffic describe the saved rows only; no absent tail is imputed or silently removed.
 
-Independent work by Harsh Kashyap. No affiliation or endorsement implied.
+## Source and research scope
 
-The first platform attempt (`49696446326`) stopped before simulation because Ubuntu lacked `libtcmalloc_minimal.so.4`. Its failed report and logs are retained. The follow-up installs Ubuntu’s `libtcmalloc-minimal4t64` package and records the linked-library inventory; it does not change the simulator, fixture or scientific outcomes.
+Haneul Park, Grant Ayers, Nam Sung Kim, Philip Levis and Brian Morris, [Rethinking Compression for CXL Memory Expanders at Hyperscale](https://sing.stanford.edu/site/assets/publications/park-micro26.pdf), MICRO 2026. The full 15-page paper, 18 figures and three tables were read. [Pinned COLA source](https://github.com/google-systems-research/cold-memory-model/tree/c82e43ec01b447ff7b43205bbeb1674de0d5be17) and [archived release](https://doi.org/10.5281/zenodo.22137537). This uses all ten released synthetic reduced profiles, not private fleet traces, source hardware or unavailable external benchmarks.
 
-The second attempt (`49696759263`) resolved the allocator but stopped before simulation for missing Protobuf and HDF5 shared libraries. Its `ldd` inventory identified all three remaining library files. The next environment correction installs their official Ubuntu runtime packages; the simulator checksum, request fixture and pass criteria remain unchanged.
+The registered transform rotates adjacent arrival gaps by a fixed offset while retaining request order/payload, first/last timestamps, total duration and exact gap multiset. It changes timing/locality alignment without preserving every temporal property. The paper already studies locality and timing; this is not claimed as a newly discovered phenomenon, improved codec or production speedup. All six LZ4/Zstd × 1/2/4 KiB controls remain available.
 
-The third attempt (`49697125366`) resolved the shared libraries, then stopped while mapping the published 64 GiB simulated address space. The fourth preflight enables Linux memory overcommit on the disposable runner and saves the before/after policy and memory inventory. This permits sparse virtual mapping; it does not provide 64 GiB of physical RAM or guarantee that full scientific runs will fit. The source hardware configuration and the twelve-request fixture are unchanged.
+The original tr7/tr8 download failures occurred before simulation. The one-time prospectively frozen follow-up changed no runner, source, binary, generation seed, timing transform or budget. It ran unexecuted scientific jobs, not repeats of completed ones. Original and follow-up run/commit/artifact receipts remain separate. No scientific retry loop, common-prefix replacement or favorable-output selection was used.
 
-The fourth attempt (`49697817889`) stopped earlier during package-index acquisition: an unrelated preinstalled Microsoft repository returned HTTP 403. No compatibility fixture ran and no artifact was produced. The next attempt restricts APT to Ubuntu’s existing signed `ubuntu.sources`; signature verification remains enabled.
+## Review application
 
-## Frozen study
+Inspect every saved profile/job, full-request and 99.99% gates, exact denominator, missing count, means/tails, zero rows, hits/misses, four controllers and simulated read traffic. Exports carry the paired timing job, both incomplete primary states, notes, limits and artifact hashes. The completion matrix does not round missing rows into “100% complete.” Notes stay local.
 
-The fifth platform attempt (`49698016310`) completed all twelve authored requests. The generator dependency preflight (`49698636334`) also passed on Ubuntu with the exact local package versions. These clear compatibility gates, not the scientific workload.
+The separate local lab accepts up to 200 integer nanosecond gaps and illustrates the fixed rotation from a stated 0 ns start. Exact timestamps and a shared-axis figure show what is preserved. It is authored/user-entered data, not a measured trace, simulator or latency/codec predictor. It uploads nothing.
 
-[Protocol](PROTOCOL.md) and [120-job manifest](STUDY_MANIFEST.json) are committed before scientific execution. Ten full released profiles, six configurations and two matched timing conditions are retained. A missing or incomplete primary job prevents the ten-profile aggregate; failed outputs remain visible. The study workflow is manual and has no automatic scientific retries. The application and scientific findings are still pending.
+## Verification
+
+Independent streaming checks recomputed all 120 saved metric records, verified 960 gzip archives and 60 exact timing pairs. They retained zero-latency rows and final counters, without storing duplicate raw uncompressed trees. The checks independently verify accounting/transformation invariants, not gem5 itself or a hardware model. Raw ZIPs remain retained separately with digests; they are not runtime assets or included as gigabytes in the repository.
+
+Python 3.12+, NumPy for the original aggregator, and Node for local-lab verification:
+
+```sh
+python3 validate_release.py
+python3 check_gap_lab.py
+node --check site/app.js
+python3 scripts/build_site.py
+python3 -m http.server 4723 --directory site
+```
+
+The release validator checks 30 scientific seals, all 120 projected jobs, cohort provenance and both failed primary gates. Pages checks saved evidence; it does not run the simulator. The raw archive check scripts require the retained ZIPs under the documented original/follow-up QA directories; their exact artifact IDs/digests are in the receipts. GitHub artifact availability is time-limited, so those checks are not represented as a self-contained raw-data rerun from the compact website alone.
+
+The prospective original science release was14899312f4bbf0d9aa6a84bb08074c8e4a9de7e3, workflow49699129001. The unrun-only follow-up freeze was4ec8f2842462c35561c5a8d53a58dfd8fbfc82ad, workflow49717755500. The site is a later presentation release. Original platform failures remain in PLATFORM_HISTORY.md and repository history. Source and archived simulator notices remain separate; paper figures/private inputs are not redistributed.
+
+Native checks cover actual completion deficits, follow-up provenance, all selector axes, notes Undo, actual JSON/Markdown readback, invalid/exact gap inputs, responsive and large-text repairs, evidence recovery and editor Cancel/rebind. Spoken screen reader, real device/full browser zoom, OS reduced motion, denied storage, complete contrast and performance audits remain gaps. No scores are invented. No outreach is sent.

@@ -1,0 +1,19 @@
+{
+  "id": "philip-levis",
+  "name": "Philip Levis",
+  "checked_date": "2026-12-16",
+  "official_profile": "https://www.cs.stanford.edu/people/philip-levis",
+  "personal_homepage": "https://csl.stanford.edu/~pal/",
+  "title": "Professor of Computer Science and Electrical Engineering, Stanford",
+  "aliases_checked": [
+    "Philip Levis",
+    "Phil Levis",
+    "pal@cs.stanford.edu"
+  ],
+  "original294_match": false,
+  "prior177_match": false,
+  "research_direction": "Homepage explicitly emphasizes computer memory; selected MICRO2026 CXL compression/COLA paper, not historical Trickle work.",
+  "paper_affiliation_note": "Paper lists Levis at Google; current faculty affiliation verified separately, no recruiting assumption.",
+  "new_mail_sent": false,
+  "gmail_used": false
+}

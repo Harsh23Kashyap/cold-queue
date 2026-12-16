@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "profiles": [
+    {
+      "profile": "tr0",
+      "metrics_recomputed": 12,
+      "archives_verified": 96,
+      "timing_pairs_verified": 6,
+      "state": "terminal_all_attempted"
+    },
+    {
+      "profile": "tr1",
+      "metrics_recomputed": 12,
+      "archives_verified": 96,
+      "timing_pairs_verified": 6,
+      "state": "terminal_all_attempted"
+    },
+    {
+      "profile": "tr2",
+      "metrics_recomputed": 12,
+      "archives_verified": 96,
+      "timing_pairs_verified": 6,
+      "state": "terminal_all_attempted"
+    },
+    {
+      "profile": "tr3",
+      "metrics_recomputed": 12,
+      "archives_verified": 96,
+      "timing_pairs_verified": 6,
+      "state": "terminal_all_attempted"
+    },
+    {
+      "profile": "tr4",
+      "metrics_recomputed": 12,
+      "archives_verified": 96,
+      "timing_pairs_verified": 6,
+      "state": "terminal_all_attempted"
+    },
+    {
+      "profile": "tr5",
+      "metrics_recomputed": 12,
+      "archives_verified": 96,
+      "timing_pairs_verified": 6,
+      "state": "terminal_all_attempted"
+    },
+    {
+      "profile": "tr6",
+      "metrics_recomputed": 12,
+      "archives_verified": 96,
+      "timing_pairs_verified": 6,
+      "state": "terminal_all_attempted"
+    },
+    {
+      "profile": "tr7",
+      "metrics_recomputed": 0,
+      "archives_verified": 0,
+      "timing_pairs_verified": 0,
+      "state": "terminal_preparation_failure"
+    },
+    {
+      "profile": "tr8",
+      "metrics_recomputed": 0,
+      "archives_verified": 0,
+      "timing_pairs_verified": 0,
+      "state": "terminal_preparation_failure"
+    },
+    {
+      "profile": "tr9",
+      "metrics_recomputed": 12,
+      "archives_verified": 96,
+      "timing_pairs_verified": 6,
+      "state": "terminal_all_attempted"
+    }
+  ],
+  "no_scientific_rerun": true,
+  "original_primary": "incomplete_no_survivor_average"
+}

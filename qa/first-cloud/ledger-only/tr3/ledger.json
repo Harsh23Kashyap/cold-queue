@@ -1,0 +1,1335 @@
+{
+  "profile": "tr3",
+  "state": "terminal_all_attempted",
+  "jobs": [
+    {
+      "id": "tr3-lz4-1024-original",
+      "profile": "tr3",
+      "codec": "lz4",
+      "block_size": 1024,
+      "timing": "original",
+      "experiment": "fleet",
+      "state": "terminal_zero",
+      "trace_sha256": "e9f79b3246b6b043f1273d56aebd0b184a82e1f40a7b76ff4566a00338f0be43",
+      "command": [
+        "/home/runner/work/cold-queue/cold-queue/gem5.opt",
+        "--outdir=/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-lz4-1024-original",
+        "/home/runner/work/cold-queue/cold-queue/upstream/ae_reproduce_scripts/gem5_sim_config.py",
+        "--trace-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/traces/lz4-1024-original.txt",
+        "--output-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-lz4-1024-original/latency_rows.txt",
+        "--block-size",
+        "1024",
+        "--experiment",
+        "fleet"
+      ],
+      "expected_requests": 2090384,
+      "returncode": 0,
+      "metrics": {
+        "requests": 2090384,
+        "completed": 2090382,
+        "missing": 2,
+        "completion_fraction": "0.9999990432379888097115171184",
+        "full_primary_eligible": false,
+        "source_completion_eligible": true,
+        "completion_marker": false,
+        "max_tick_marker": true,
+        "latency_sum_ns": "387239346.00",
+        "mean_latency_ns": "185.2481249838546256138830128",
+        "p95_latency_ns": "400.00",
+        "p99_latency_ns": "616.00",
+        "hits": 926329,
+        "misses": 1164053,
+        "memory_read_bytes": 602751288,
+        "controller_bytes": {
+          "0": 179414008,
+          "1": 154206592,
+          "2": 141842880,
+          "3": 127287808
+        },
+        "bandwidth_inflation": "4.505391299293621931302508345",
+        "zero_latency_rows": 14
+      },
+      "elapsed_seconds": 328.4905763679999,
+      "evidence_files": [
+        {
+          "file": "citations.bib.gz",
+          "raw_sha256": "107591e44a9aaf00921aa25e1ff6542570e2a7eb81536764c828f6646f2a8dd5",
+          "gzip_sha256": "37db0a9209668d0d3f222f09f32ce8aa8a18e237f6e37c798a47aa3489aa775c",
+          "raw_bytes": 4664,
+          "gzip_bytes": 1553
+        },
+        {
+          "file": "config.ini.gz",
+          "raw_sha256": "3f72451ece1cecb47d01c6d245fa348cdde3b1791258bc4e0cc23aa66cc66a37",
+          "gzip_sha256": "7278f541d4b57569aadad87cdb39160bcf09e3cdbf5b6ca26bacf609ad0fac83",
+          "raw_bytes": 15081,
+          "gzip_bytes": 2504
+        },
+        {
+          "file": "config.json.gz",
+          "raw_sha256": "4c31d0c5683e8675f60f918d256de5394e5470f7a0e746040e5cdecb36da4f7c",
+          "gzip_sha256": "3cfb83d5225a6044ac93f48b26a137eba1fe01c5e99b015f4c5165f72e1d36b9",
+          "raw_bytes": 35217,
+          "gzip_bytes": 3377
+        },
+        {
+          "file": "latency_rows.txt.gz",
+          "raw_sha256": "dce84db780128711163c2d8ec7c8aaf2919ad353bc85af1579109ed3ccd0342f",
+          "gzip_sha256": "19ea701c9f160e3225b99a78f7c423fac092fbbbf94d5953c9c9d8be27a8830e",
+          "raw_bytes": 165140638,
+          "gzip_bytes": 26894192
+        },
+        {
+          "file": "stats.txt.gz",
+          "raw_sha256": "84f70b60f7035f0f4c07d58daa80c735b70d19a07a2abd0b9f58a1d8013b9a99",
+          "gzip_sha256": "b468aacddcfed36ec541b001faa3ecca7b71e0eea8f06e8204cf81b74e5a8002",
+          "raw_bytes": 215047,
+          "gzip_bytes": 17222
+        },
+        {
+          "file": "stderr.txt.gz",
+          "raw_sha256": "d4b229c7cec8ba6a35596d182e7db3219b8c053ccc91667a1ea5520c3b6e9d86",
+          "gzip_sha256": "9b5207331f8f342d24ec6c53713c3096c0aef9a62af7b5f75339c2a16289d425",
+          "raw_bytes": 3530440,
+          "gzip_bytes": 235320
+        },
+        {
+          "file": "stdout.txt.gz",
+          "raw_sha256": "b25a97ac08eb66d0170aee6c0e6ffc6d81628d9ec316b25fc4389195edcc4d5c",
+          "gzip_sha256": "38314335be80522b5d31ea97560bf7de2efce8ca7ddaf299c5d89732eee1db6f",
+          "raw_bytes": 1072,
+          "gzip_bytes": 500
+        }
+      ]
+    },
+    {
+      "id": "tr3-lz4-1024-rotated",
+      "profile": "tr3",
+      "codec": "lz4",
+      "block_size": 1024,
+      "timing": "rotated",
+      "experiment": "fleet",
+      "state": "terminal_zero",
+      "trace_sha256": "68c468703dbd01e05433b4632b04bd62817c862a5ec49b67f49dae3d460d1af7",
+      "command": [
+        "/home/runner/work/cold-queue/cold-queue/gem5.opt",
+        "--outdir=/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-lz4-1024-rotated",
+        "/home/runner/work/cold-queue/cold-queue/upstream/ae_reproduce_scripts/gem5_sim_config.py",
+        "--trace-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/traces/lz4-1024-rotated.txt",
+        "--output-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-lz4-1024-rotated/latency_rows.txt",
+        "--block-size",
+        "1024",
+        "--experiment",
+        "fleet"
+      ],
+      "expected_requests": 2090384,
+      "returncode": 0,
+      "metrics": {
+        "requests": 2090384,
+        "completed": 2090382,
+        "missing": 2,
+        "completion_fraction": "0.9999990432379888097115171184",
+        "full_primary_eligible": false,
+        "source_completion_eligible": true,
+        "completion_marker": false,
+        "max_tick_marker": true,
+        "latency_sum_ns": "386555640.00",
+        "mean_latency_ns": "184.9210527071128626251087122",
+        "p95_latency_ns": "400.00",
+        "p99_latency_ns": "615.00",
+        "hits": 926330,
+        "misses": 1164052,
+        "memory_read_bytes": 602752368,
+        "controller_bytes": {
+          "0": 179414256,
+          "1": 154206848,
+          "2": 141843200,
+          "3": 127288064
+        },
+        "bandwidth_inflation": "4.505399371980814989796123388",
+        "zero_latency_rows": 10
+      },
+      "elapsed_seconds": 328.10522027000013,
+      "evidence_files": [
+        {
+          "file": "citations.bib.gz",
+          "raw_sha256": "107591e44a9aaf00921aa25e1ff6542570e2a7eb81536764c828f6646f2a8dd5",
+          "gzip_sha256": "37db0a9209668d0d3f222f09f32ce8aa8a18e237f6e37c798a47aa3489aa775c",
+          "raw_bytes": 4664,
+          "gzip_bytes": 1553
+        },
+        {
+          "file": "config.ini.gz",
+          "raw_sha256": "c72d67b7a60986541bbcd5eb26a787919a4e3b85503d0c3f11ed2a4172c802b0",
+          "gzip_sha256": "71cb9eb1d7c159bb30a9d5fa27cc42f112c65adf557023b3b9ec5f842173e1f5",
+          "raw_bytes": 15079,
+          "gzip_bytes": 2503
+        },
+        {
+          "file": "config.json.gz",
+          "raw_sha256": "cfb5ffc0769809094eec560341a95f0d4e2fc9c8f7de907de2b2fabaf63e9651",
+          "gzip_sha256": "927227298b5e452ea6fcbfdb9b99636cd5823cadd591d74117b6e9b506e9b8c8",
+          "raw_bytes": 35215,
+          "gzip_bytes": 3376
+        },
+        {
+          "file": "latency_rows.txt.gz",
+          "raw_sha256": "3eb595742435f2a5586c9635ffcc65dcf0a857aa87bada379d73cf2bb2e424a6",
+          "gzip_sha256": "4ad5b3e1e00f8457f5002466e38d7d9b20d1f7c1fdaa4a62504bfb8d4db1c6d6",
+          "raw_bytes": 165140638,
+          "gzip_bytes": 26889191
+        },
+        {
+          "file": "stats.txt.gz",
+          "raw_sha256": "75085fa892d4c3b936f17bfc8950dca81e888afbea45a3cd58fe9777174b1b0f",
+          "gzip_sha256": "b94997aa55055404beb590c7ce347d89c5969a87a7752730dec1138400a8daea",
+          "raw_bytes": 215047,
+          "gzip_bytes": 17266
+        },
+        {
+          "file": "stderr.txt.gz",
+          "raw_sha256": "20a4e5988b635ee7195390aac0f6dbc94743a6374b53310e62bdfa57ca7099c9",
+          "gzip_sha256": "0bc20c6ec70f69cc19486f2a08e48acd74189f8e76ddf98a42c84d6d7f8b8e64",
+          "raw_bytes": 3504127,
+          "gzip_bytes": 234766
+        },
+        {
+          "file": "stdout.txt.gz",
+          "raw_sha256": "d71c193357ac5e026503adcf7ed21a5fc798b6ad8b7fe72be5d10bed124f85a5",
+          "gzip_sha256": "ad1d899661f712e5dc51fb8db47a6b0cba594ae1e949aa77f234dddc16534178",
+          "raw_bytes": 1068,
+          "gzip_bytes": 500
+        }
+      ]
+    },
+    {
+      "id": "tr3-lz4-2048-original",
+      "profile": "tr3",
+      "codec": "lz4",
+      "block_size": 2048,
+      "timing": "original",
+      "experiment": "fleet",
+      "state": "terminal_zero",
+      "trace_sha256": "e91692aa8f42c6e255a56789947833eac81b92c5c39108d80e7fd6abe811c55b",
+      "command": [
+        "/home/runner/work/cold-queue/cold-queue/gem5.opt",
+        "--outdir=/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-lz4-2048-original",
+        "/home/runner/work/cold-queue/cold-queue/upstream/ae_reproduce_scripts/gem5_sim_config.py",
+        "--trace-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/traces/lz4-2048-original.txt",
+        "--output-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-lz4-2048-original/latency_rows.txt",
+        "--block-size",
+        "2048",
+        "--experiment",
+        "fleet"
+      ],
+      "expected_requests": 2090384,
+      "returncode": 0,
+      "metrics": {
+        "requests": 2090384,
+        "completed": 2090378,
+        "missing": 6,
+        "completion_fraction": "0.9999971297139664291345513552",
+        "full_primary_eligible": false,
+        "source_completion_eligible": true,
+        "completion_marker": false,
+        "max_tick_marker": true,
+        "latency_sum_ns": "415698572.00",
+        "mean_latency_ns": "198.8628716911486822000614243",
+        "p95_latency_ns": "588.00",
+        "p99_latency_ns": "716.00",
+        "hits": 1203216,
+        "misses": 887162,
+        "memory_read_bytes": 854745184,
+        "controller_bytes": {
+          "0": 238435296,
+          "1": 218602816,
+          "2": 205804480,
+          "3": 191902592
+        },
+        "bandwidth_inflation": "6.388984910863011378803259506",
+        "zero_latency_rows": 29
+      },
+      "elapsed_seconds": 345.9204714260002,
+      "evidence_files": [
+        {
+          "file": "citations.bib.gz",
+          "raw_sha256": "107591e44a9aaf00921aa25e1ff6542570e2a7eb81536764c828f6646f2a8dd5",
+          "gzip_sha256": "37db0a9209668d0d3f222f09f32ce8aa8a18e237f6e37c798a47aa3489aa775c",
+          "raw_bytes": 4664,
+          "gzip_bytes": 1553
+        },
+        {
+          "file": "config.ini.gz",
+          "raw_sha256": "f853435565e0033fabb8dfbc1b86bc5cda80212073d21377c90bccb698548bf4",
+          "gzip_sha256": "1847cdff51afa20c5deebdce481685d47ea82114a5371cb7b235d59635c916da",
+          "raw_bytes": 15081,
+          "gzip_bytes": 2504
+        },
+        {
+          "file": "config.json.gz",
+          "raw_sha256": "00bc59ce33baf69dedc0dc46aa9469ab7220a71b502466b4dcf445fe0ae4df7b",
+          "gzip_sha256": "7d21b6477f42146404d25bb420267268469e7646f8ae8beca62219c91a7b7f34",
+          "raw_bytes": 35217,
+          "gzip_bytes": 3368
+        },
+        {
+          "file": "latency_rows.txt.gz",
+          "raw_sha256": "c73c546a151f67161822898b876f0539afbdcaa390f61308c3bdac567d1b0679",
+          "gzip_sha256": "3800953c3c704071c51b9b90b915fc8e1ef6d351d475ad975e58edd561463ed2",
+          "raw_bytes": 165140322,
+          "gzip_bytes": 27049746
+        },
+        {
+          "file": "stats.txt.gz",
+          "raw_sha256": "9a42db79b7aadf437e9cef9904811a8174e994a57fb5ca23acf27ff273791545",
+          "gzip_sha256": "41a3ab761a947d7c9d5cc55391ee794172f4382cd258aaf311f92cab009ae237",
+          "raw_bytes": 215047,
+          "gzip_bytes": 17518
+        },
+        {
+          "file": "stderr.txt.gz",
+          "raw_sha256": "b497411f977d5615592df698eef154cb8e1084d32c73764f058a44f45b3023db",
+          "gzip_sha256": "5e198ab507fc6c6ef209354f08c31c86fad4b9dd386b6c1eb2e4e0ca950e0acb",
+          "raw_bytes": 3458410,
+          "gzip_bytes": 247595
+        },
+        {
+          "file": "stdout.txt.gz",
+          "raw_sha256": "eb335a74d6fc43faeeee5417d1ae9e78f380ac09977c5e16045de4d9490626cf",
+          "gzip_sha256": "7a20500ec8239b9b9b58802f84af12abf96072719464453e682806b7a4ec84c6",
+          "raw_bytes": 1072,
+          "gzip_bytes": 501
+        }
+      ]
+    },
+    {
+      "id": "tr3-lz4-2048-rotated",
+      "profile": "tr3",
+      "codec": "lz4",
+      "block_size": 2048,
+      "timing": "rotated",
+      "experiment": "fleet",
+      "state": "terminal_zero",
+      "trace_sha256": "e1d1701fc744426ff798d0a9d4492c891a9663357c3d9164d0022581a80256c0",
+      "command": [
+        "/home/runner/work/cold-queue/cold-queue/gem5.opt",
+        "--outdir=/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-lz4-2048-rotated",
+        "/home/runner/work/cold-queue/cold-queue/upstream/ae_reproduce_scripts/gem5_sim_config.py",
+        "--trace-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/traces/lz4-2048-rotated.txt",
+        "--output-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-lz4-2048-rotated/latency_rows.txt",
+        "--block-size",
+        "2048",
+        "--experiment",
+        "fleet"
+      ],
+      "expected_requests": 2090384,
+      "returncode": 0,
+      "metrics": {
+        "requests": 2090384,
+        "completed": 2090378,
+        "missing": 6,
+        "completion_fraction": "0.9999971297139664291345513552",
+        "full_primary_eligible": false,
+        "source_completion_eligible": true,
+        "completion_marker": false,
+        "max_tick_marker": true,
+        "latency_sum_ns": "414203578.00",
+        "mean_latency_ns": "198.1476929053022946089176216",
+        "p95_latency_ns": "586.00",
+        "p99_latency_ns": "715.00",
+        "hits": 1203218,
+        "misses": 887160,
+        "memory_read_bytes": 854742224,
+        "controller_bytes": {
+          "0": 238434576,
+          "1": 218602048,
+          "2": 205803648,
+          "3": 191901952
+        },
+        "bandwidth_inflation": "6.388962785677996993845132316",
+        "zero_latency_rows": 27
+      },
+      "elapsed_seconds": 343.20344059399986,
+      "evidence_files": [
+        {
+          "file": "citations.bib.gz",
+          "raw_sha256": "107591e44a9aaf00921aa25e1ff6542570e2a7eb81536764c828f6646f2a8dd5",
+          "gzip_sha256": "37db0a9209668d0d3f222f09f32ce8aa8a18e237f6e37c798a47aa3489aa775c",
+          "raw_bytes": 4664,
+          "gzip_bytes": 1553
+        },
+        {
+          "file": "config.ini.gz",
+          "raw_sha256": "44c01ee052c9ce33e9908ba1d5a96d69315db283c8980b41107b5edc4105613a",
+          "gzip_sha256": "4a71423f9415476c24dc4d4cbcbeabf1bbb71d9b680aa37bba47533069611f13",
+          "raw_bytes": 15079,
+          "gzip_bytes": 2502
+        },
+        {
+          "file": "config.json.gz",
+          "raw_sha256": "4906ac551d9dee8fc6843efbd31fb036af8ef4def16860cae0213575fc6ba930",
+          "gzip_sha256": "4f8624b6e2fc532aafc5e34ae8464bd2e33dcb7e6424cd5bef1cb70c71163176",
+          "raw_bytes": 35215,
+          "gzip_bytes": 3367
+        },
+        {
+          "file": "latency_rows.txt.gz",
+          "raw_sha256": "bd7a4aeddbaad7576453cffe105926a55c0a8ee42468b113e03027837339680b",
+          "gzip_sha256": "10ee79fa8b59ef211ef2f62df7bba5dce5461d6831074c193d842b29ac9b227c",
+          "raw_bytes": 165140322,
+          "gzip_bytes": 27036517
+        },
+        {
+          "file": "stats.txt.gz",
+          "raw_sha256": "62e7ff6fe42eebc708002c930ddbb3dcc0b2e6114430903c0da33867a9c46702",
+          "gzip_sha256": "04b36efb553e258ebd6b4a05eef7763b1fbacad58a59a6da85a49fa7c89afa66",
+          "raw_bytes": 215047,
+          "gzip_bytes": 17479
+        },
+        {
+          "file": "stderr.txt.gz",
+          "raw_sha256": "3d5448b41985c9f63f09cdb9a898a6ecad2efe1c825634064f582b0b0b488d4f",
+          "gzip_sha256": "3a46c6ec2423c32fcd36e8aebcd138b334a93fa7c398c5d594a95de69fd58ea8",
+          "raw_bytes": 3504862,
+          "gzip_bytes": 248758
+        },
+        {
+          "file": "stdout.txt.gz",
+          "raw_sha256": "72bb3ff5a9348678773047bee43129aa2a91f9f6f24569b31430696aa3dcf170",
+          "gzip_sha256": "3946beb6d1164b3c7eb709197ad6cf2c0808fb21b27d8a513cfa54bbb7d01092",
+          "raw_bytes": 1068,
+          "gzip_bytes": 500
+        }
+      ]
+    },
+    {
+      "id": "tr3-lz4-4096-original",
+      "profile": "tr3",
+      "codec": "lz4",
+      "block_size": 4096,
+      "timing": "original",
+      "experiment": "fleet",
+      "state": "terminal_zero",
+      "trace_sha256": "942908b34f0c5cfc32c258f917d6662545992c60c9521ff7ef4c42712f43deac",
+      "command": [
+        "/home/runner/work/cold-queue/cold-queue/gem5.opt",
+        "--outdir=/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-lz4-4096-original",
+        "/home/runner/work/cold-queue/cold-queue/upstream/ae_reproduce_scripts/gem5_sim_config.py",
+        "--trace-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/traces/lz4-4096-original.txt",
+        "--output-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-lz4-4096-original/latency_rows.txt",
+        "--block-size",
+        "4096",
+        "--experiment",
+        "fleet"
+      ],
+      "expected_requests": 2090384,
+      "returncode": 0,
+      "metrics": {
+        "requests": 2090384,
+        "completed": 2090371,
+        "missing": 13,
+        "completion_fraction": "0.9999937810469272631248612695",
+        "full_primary_eligible": false,
+        "source_completion_eligible": true,
+        "completion_marker": false,
+        "max_tick_marker": true,
+        "latency_sum_ns": "488179796.00",
+        "mean_latency_ns": "233.5373940798068859546941667",
+        "p95_latency_ns": "814.00",
+        "p99_latency_ns": "1066.00",
+        "hits": 1458906,
+        "misses": 631465,
+        "memory_read_bytes": 1154656856,
+        "controller_bytes": {
+          "0": 306731992,
+          "1": 292387392,
+          "2": 282732032,
+          "3": 272805440
+        },
+        "bandwidth_inflation": "8.630770985150482856870861680",
+        "zero_latency_rows": 47
+      },
+      "elapsed_seconds": 350.62044056699983,
+      "evidence_files": [
+        {
+          "file": "citations.bib.gz",
+          "raw_sha256": "107591e44a9aaf00921aa25e1ff6542570e2a7eb81536764c828f6646f2a8dd5",
+          "gzip_sha256": "37db0a9209668d0d3f222f09f32ce8aa8a18e237f6e37c798a47aa3489aa775c",
+          "raw_bytes": 4664,
+          "gzip_bytes": 1553
+        },
+        {
+          "file": "config.ini.gz",
+          "raw_sha256": "8b8e06a4aeba504db2ac3c4638f08acdf81966b2b7c0ffa6706a537112ff1e6e",
+          "gzip_sha256": "55eb8dac7bd9b3b872a3dcb4f7990798561e2579b5f6ef77c3ecb2cc258cf803",
+          "raw_bytes": 15081,
+          "gzip_bytes": 2502
+        },
+        {
+          "file": "config.json.gz",
+          "raw_sha256": "44ed80283d3dde2d4d1f4690dd8c76c2f22649ee6ff7712e28f945e2c9dd79b5",
+          "gzip_sha256": "e97e32b28e2c7ce8d00fc3659660810e264509bc8da10a26894cfe59d212983e",
+          "raw_bytes": 35217,
+          "gzip_bytes": 3370
+        },
+        {
+          "file": "latency_rows.txt.gz",
+          "raw_sha256": "cd0a84fea02dd78f3e3623f2821082f1ad24f32eed6fd2e6260a18b9a6c68d45",
+          "gzip_sha256": "81fa3c66861dbbab40f2ee4601b9b57be26aebea51f0fbe3b173535920331bf2",
+          "raw_bytes": 165139769,
+          "gzip_bytes": 26953021
+        },
+        {
+          "file": "stats.txt.gz",
+          "raw_sha256": "70ae09439fe55af631e67d2d389ebf3d2f1c7f7cd918e19ba8115c80ebd5a156",
+          "gzip_sha256": "861a1abc17911d8b36cc3b66f97f0e6da5f0c7739cfa40d1ae463f86860c8d5e",
+          "raw_bytes": 215049,
+          "gzip_bytes": 17805
+        },
+        {
+          "file": "stderr.txt.gz",
+          "raw_sha256": "b18645250e4c438775e71274ac014a557e52ef659e39a240671ff5ea5ff34285",
+          "gzip_sha256": "816962eebaa4f65999a262ce7d3eba31e7cf26754515aa899aa8990a9233d3de",
+          "raw_bytes": 3151621,
+          "gzip_bytes": 241030
+        },
+        {
+          "file": "stdout.txt.gz",
+          "raw_sha256": "ecc3eb5f8bbb4fbb55b5227050a940b98cb65175c1b788fbab93bec8ec1646cf",
+          "gzip_sha256": "977d28173b81d822c3cd19e9837c977dda9f4f94777bac1523ddde6dd0c9183a",
+          "raw_bytes": 1072,
+          "gzip_bytes": 502
+        }
+      ]
+    },
+    {
+      "id": "tr3-lz4-4096-rotated",
+      "profile": "tr3",
+      "codec": "lz4",
+      "block_size": 4096,
+      "timing": "rotated",
+      "experiment": "fleet",
+      "state": "terminal_zero",
+      "trace_sha256": "22ba7f059a441dadf5f3d961b8c7532d99bbd3ae14de82136168597be52f5884",
+      "command": [
+        "/home/runner/work/cold-queue/cold-queue/gem5.opt",
+        "--outdir=/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-lz4-4096-rotated",
+        "/home/runner/work/cold-queue/cold-queue/upstream/ae_reproduce_scripts/gem5_sim_config.py",
+        "--trace-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/traces/lz4-4096-rotated.txt",
+        "--output-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-lz4-4096-rotated/latency_rows.txt",
+        "--block-size",
+        "4096",
+        "--experiment",
+        "fleet"
+      ],
+      "expected_requests": 2090384,
+      "returncode": 0,
+      "metrics": {
+        "requests": 2090384,
+        "completed": 2090371,
+        "missing": 13,
+        "completion_fraction": "0.9999937810469272631248612695",
+        "full_primary_eligible": false,
+        "source_completion_eligible": true,
+        "completion_marker": false,
+        "max_tick_marker": true,
+        "latency_sum_ns": "484733923.00",
+        "mean_latency_ns": "231.8889436372777846611917215",
+        "p95_latency_ns": "814.00",
+        "p99_latency_ns": "1066.00",
+        "hits": 1458905,
+        "misses": 631466,
+        "memory_read_bytes": 1154665568,
+        "controller_bytes": {
+          "0": 306734048,
+          "1": 292389696,
+          "2": 282734144,
+          "3": 272807680
+        },
+        "bandwidth_inflation": "8.630836105169847840407276986",
+        "zero_latency_rows": 56
+      },
+      "elapsed_seconds": 348.87038617100006,
+      "evidence_files": [
+        {
+          "file": "citations.bib.gz",
+          "raw_sha256": "107591e44a9aaf00921aa25e1ff6542570e2a7eb81536764c828f6646f2a8dd5",
+          "gzip_sha256": "37db0a9209668d0d3f222f09f32ce8aa8a18e237f6e37c798a47aa3489aa775c",
+          "raw_bytes": 4664,
+          "gzip_bytes": 1553
+        },
+        {
+          "file": "config.ini.gz",
+          "raw_sha256": "a1c16d352fe934a3e2ca5a48a698fc5c4008ccf0390ab22a9e826cb38693e072",
+          "gzip_sha256": "b4c467c3a1688d5c42c9da01db94a997c4e75a9307f8d1ef064edc14b209f695",
+          "raw_bytes": 15079,
+          "gzip_bytes": 2500
+        },
+        {
+          "file": "config.json.gz",
+          "raw_sha256": "72c35e21cbb1fdb4716f37f28aa297e8d4fd43049ed77e91979cc01399c6f04a",
+          "gzip_sha256": "1c26a876dcccfd138a177e2bf6b03deb0fcfa934c76ae838c9e0804bb567b868",
+          "raw_bytes": 35215,
+          "gzip_bytes": 3369
+        },
+        {
+          "file": "latency_rows.txt.gz",
+          "raw_sha256": "2e6ed7a3493aa285e2398da3d16029b3f5e3e7a1f61ce5b3b464710dc7f13d4b",
+          "gzip_sha256": "2bf30dec24fc1b3cb6770cca49a9b46b9488e6b1f7f37e23424f3101fd53c675",
+          "raw_bytes": 165139769,
+          "gzip_bytes": 26934990
+        },
+        {
+          "file": "stats.txt.gz",
+          "raw_sha256": "f6803d24b6a31a7c7633e6f503c7522f20b44b8d394d2ef07414076b7add3426",
+          "gzip_sha256": "dac6de2ef60319624654517fb111b667fc313feb05647c892911a7d0af3b8173",
+          "raw_bytes": 215049,
+          "gzip_bytes": 17793
+        },
+        {
+          "file": "stderr.txt.gz",
+          "raw_sha256": "318b18a115cc91c28654ee4684371c6da0fe4d0b3b6ca463d2defcf936ca1fc3",
+          "gzip_sha256": "88fdd08b9709f50114c7f162df28decd78303d8195d1179a3af05dabcbc2ea2a",
+          "raw_bytes": 3207481,
+          "gzip_bytes": 246661
+        },
+        {
+          "file": "stdout.txt.gz",
+          "raw_sha256": "31717a627287e3f4a71e7c037bdc988c57168ae0f7f474b27513ad4c6384918c",
+          "gzip_sha256": "b70132081bcc860a8fea94db3b658395d4eaf141ef42408e449ef001a06dcc1b",
+          "raw_bytes": 1068,
+          "gzip_bytes": 500
+        }
+      ]
+    },
+    {
+      "id": "tr3-zstd-1024-original",
+      "profile": "tr3",
+      "codec": "zstd",
+      "block_size": 1024,
+      "timing": "original",
+      "experiment": "fleet",
+      "state": "terminal_zero",
+      "trace_sha256": "cf0aec87f49355e6c5ecb8430e4ae77c8d1b435956015a979204fe494de34008",
+      "command": [
+        "/home/runner/work/cold-queue/cold-queue/gem5.opt",
+        "--outdir=/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-zstd-1024-original",
+        "/home/runner/work/cold-queue/cold-queue/upstream/ae_reproduce_scripts/gem5_sim_config.py",
+        "--trace-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/traces/zstd-1024-original.txt",
+        "--output-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-zstd-1024-original/latency_rows.txt",
+        "--block-size",
+        "1024",
+        "--experiment",
+        "fleet"
+      ],
+      "expected_requests": 2090384,
+      "returncode": 0,
+      "metrics": {
+        "requests": 2090384,
+        "completed": 2090382,
+        "missing": 2,
+        "completion_fraction": "0.9999990432379888097115171184",
+        "full_primary_eligible": false,
+        "source_completion_eligible": true,
+        "completion_marker": false,
+        "max_tick_marker": true,
+        "latency_sum_ns": "384688520.80",
+        "mean_latency_ns": "184.0278574920756110605621365",
+        "p95_latency_ns": "391.00",
+        "p99_latency_ns": "591.00",
+        "hits": 926329,
+        "misses": 1164053,
+        "memory_read_bytes": 448902904,
+        "controller_bytes": {
+          "0": 145517496,
+          "1": 120553152,
+          "2": 107286976,
+          "3": 75545280
+        },
+        "bandwidth_inflation": "3.355419188932931875609338389",
+        "zero_latency_rows": 17
+      },
+      "elapsed_seconds": 339.96079210100015,
+      "evidence_files": [
+        {
+          "file": "citations.bib.gz",
+          "raw_sha256": "107591e44a9aaf00921aa25e1ff6542570e2a7eb81536764c828f6646f2a8dd5",
+          "gzip_sha256": "37db0a9209668d0d3f222f09f32ce8aa8a18e237f6e37c798a47aa3489aa775c",
+          "raw_bytes": 4664,
+          "gzip_bytes": 1553
+        },
+        {
+          "file": "config.ini.gz",
+          "raw_sha256": "78bbaf5fd7dc8ab0dc3081e89e8a3fb3d4a48e195b57e86a01cde7ab26dd54d1",
+          "gzip_sha256": "b9ab6c0fdb8ca44ab1d2e69f3a89b54d2dfef91a2bd7fb7357ce98a8f8a4266d",
+          "raw_bytes": 15083,
+          "gzip_bytes": 2504
+        },
+        {
+          "file": "config.json.gz",
+          "raw_sha256": "6bd6512906253aa639dd876fb88f6b81c02b592bea65aa0bf338269383c0fc95",
+          "gzip_sha256": "69bfcfc6a194eb42b7e707ba5d3a89fa0d94a0a39c1f4f1d6acfe9f0c64571da",
+          "raw_bytes": 35219,
+          "gzip_bytes": 3378
+        },
+        {
+          "file": "latency_rows.txt.gz",
+          "raw_sha256": "28e7a8f77a23eed070b5193f06e9589037a370a317934cd7421a679802e6a98c",
+          "gzip_sha256": "53734d2cdeb2041a39182c77be4baf1f88b9bcc6b7d98f3eceb484b0accc3f5b",
+          "raw_bytes": 165140638,
+          "gzip_bytes": 26867921
+        },
+        {
+          "file": "stats.txt.gz",
+          "raw_sha256": "aeedebb1bd2425a40b14a8df0d0aeb344475391c7456089f10ba406cf63acef5",
+          "gzip_sha256": "0bb91597b57d36c57fed11cfe34a6820686554120f511f04381d8a7fc364c9b8",
+          "raw_bytes": 215045,
+          "gzip_bytes": 17166
+        },
+        {
+          "file": "stderr.txt.gz",
+          "raw_sha256": "c9305ebf4fae0ece80b384f95afa5d2e870c3ed5cfb26b534bae6fbbff03c005",
+          "gzip_sha256": "e9b56e83c8132991df37225ee697ef77f2ccd47d37726966c048703d2de5d8f7",
+          "raw_bytes": 2988304,
+          "gzip_bytes": 199492
+        },
+        {
+          "file": "stdout.txt.gz",
+          "raw_sha256": "18364e69c583843eba4b1b6f386a1a6a4b10ca133382a146a129b4dfa60d50c1",
+          "gzip_sha256": "86adddd0d260f61286e00e99f1a21a1e6a1e63934b2ddfc84150c1392761884b",
+          "raw_bytes": 1076,
+          "gzip_bytes": 501
+        }
+      ]
+    },
+    {
+      "id": "tr3-zstd-1024-rotated",
+      "profile": "tr3",
+      "codec": "zstd",
+      "block_size": 1024,
+      "timing": "rotated",
+      "experiment": "fleet",
+      "state": "terminal_zero",
+      "trace_sha256": "24ede56fdb0c0b4f7ae25eba18d9a8c742dfa1ef479b941bdf20bf03e8c5e889",
+      "command": [
+        "/home/runner/work/cold-queue/cold-queue/gem5.opt",
+        "--outdir=/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-zstd-1024-rotated",
+        "/home/runner/work/cold-queue/cold-queue/upstream/ae_reproduce_scripts/gem5_sim_config.py",
+        "--trace-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/traces/zstd-1024-rotated.txt",
+        "--output-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-zstd-1024-rotated/latency_rows.txt",
+        "--block-size",
+        "1024",
+        "--experiment",
+        "fleet"
+      ],
+      "expected_requests": 2090384,
+      "returncode": 0,
+      "metrics": {
+        "requests": 2090384,
+        "completed": 2090382,
+        "missing": 2,
+        "completion_fraction": "0.9999990432379888097115171184",
+        "full_primary_eligible": false,
+        "source_completion_eligible": true,
+        "completion_marker": false,
+        "max_tick_marker": true,
+        "latency_sum_ns": "383993721.94",
+        "mean_latency_ns": "183.6954785967349508367370174",
+        "p95_latency_ns": "391.00",
+        "p99_latency_ns": "592.00",
+        "hits": 926326,
+        "misses": 1164056,
+        "memory_read_bytes": 448904016,
+        "controller_bytes": {
+          "0": 145517904,
+          "1": 120553408,
+          "2": 107287232,
+          "3": 75545472
+        },
+        "bandwidth_inflation": "3.355427500810856580280542025",
+        "zero_latency_rows": 12
+      },
+      "elapsed_seconds": 327.3214188390002,
+      "evidence_files": [
+        {
+          "file": "citations.bib.gz",
+          "raw_sha256": "107591e44a9aaf00921aa25e1ff6542570e2a7eb81536764c828f6646f2a8dd5",
+          "gzip_sha256": "37db0a9209668d0d3f222f09f32ce8aa8a18e237f6e37c798a47aa3489aa775c",
+          "raw_bytes": 4664,
+          "gzip_bytes": 1553
+        },
+        {
+          "file": "config.ini.gz",
+          "raw_sha256": "0fb910c926dcd1125157b25df3f598f012fc0a56cf2feec3eaba42f7268c0d15",
+          "gzip_sha256": "c83b289e9314d88fcce2975e131aa0a8a50e74dd35cf9c801a6e195bf51a8ec5",
+          "raw_bytes": 15081,
+          "gzip_bytes": 2503
+        },
+        {
+          "file": "config.json.gz",
+          "raw_sha256": "d9f1ff75d43c5f4aedd2fae0fa7ccf494ae7565ae70bbb079709d7c3f49c5ebf",
+          "gzip_sha256": "71978904b94fbfb586ffd9e397fdd86e9a0008cdc049485139f04212a8b4e6fb",
+          "raw_bytes": 35217,
+          "gzip_bytes": 3376
+        },
+        {
+          "file": "latency_rows.txt.gz",
+          "raw_sha256": "f5d5fe3d6d46fd984d6beeee76e3b4f94089835766c6b42b1bc92f03ffeb12be",
+          "gzip_sha256": "434d9953a880e75a6f133655150d30addd876e58c06a0f2e94c1ea8fe6806234",
+          "raw_bytes": 165140638,
+          "gzip_bytes": 26857443
+        },
+        {
+          "file": "stats.txt.gz",
+          "raw_sha256": "45194b3505084e802738ebc71af3c098311ae345cba1771439d017335c6c36ef",
+          "gzip_sha256": "ac056e8e66999447ad84c3a70b9ffcd04d251b733c45e84ed9139e20af040ef6",
+          "raw_bytes": 215045,
+          "gzip_bytes": 17194
+        },
+        {
+          "file": "stderr.txt.gz",
+          "raw_sha256": "c3ac47622a87a539cd9f8390ea93a1e4a4ce6ac960bb105f0276944214790cb1",
+          "gzip_sha256": "32e08a7d3c6bae20a8acb747d234da48bc32f501c78a6cf672358c898d5e7080",
+          "raw_bytes": 2972869,
+          "gzip_bytes": 196968
+        },
+        {
+          "file": "stdout.txt.gz",
+          "raw_sha256": "8afda4f312232eb53797e15fb007f42d7ed416fafaf5a9d62e207ae9a241eb9d",
+          "gzip_sha256": "010482050a479c32a624ebf2aae4f07e8e1dd26ebb1aa1404f4b01d4c79baf7a",
+          "raw_bytes": 1072,
+          "gzip_bytes": 500
+        }
+      ]
+    },
+    {
+      "id": "tr3-zstd-2048-original",
+      "profile": "tr3",
+      "codec": "zstd",
+      "block_size": 2048,
+      "timing": "original",
+      "experiment": "fleet",
+      "state": "terminal_zero",
+      "trace_sha256": "f1f5d03710e2d5f2a866561a1831e348383caa684debce6ea17d001357bfc888",
+      "command": [
+        "/home/runner/work/cold-queue/cold-queue/gem5.opt",
+        "--outdir=/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-zstd-2048-original",
+        "/home/runner/work/cold-queue/cold-queue/upstream/ae_reproduce_scripts/gem5_sim_config.py",
+        "--trace-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/traces/zstd-2048-original.txt",
+        "--output-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-zstd-2048-original/latency_rows.txt",
+        "--block-size",
+        "2048",
+        "--experiment",
+        "fleet"
+      ],
+      "expected_requests": 2090384,
+      "returncode": 0,
+      "metrics": {
+        "requests": 2090384,
+        "completed": 2090378,
+        "missing": 6,
+        "completion_fraction": "0.9999971297139664291345513552",
+        "full_primary_eligible": false,
+        "source_completion_eligible": true,
+        "completion_marker": false,
+        "max_tick_marker": true,
+        "latency_sum_ns": "378953630.84",
+        "mean_latency_ns": "181.2847393342256759303819692",
+        "p95_latency_ns": "519.00",
+        "p99_latency_ns": "666.00",
+        "hits": 1203207,
+        "misses": 887171,
+        "memory_read_bytes": 646816936,
+        "controller_bytes": {
+          "0": 187715688,
+          "1": 162929024,
+          "2": 152951488,
+          "3": 143220736
+        },
+        "bandwidth_inflation": "4.834778506566754912269455572",
+        "zero_latency_rows": 32
+      },
+      "elapsed_seconds": 335.0743410549999,
+      "evidence_files": [
+        {
+          "file": "citations.bib.gz",
+          "raw_sha256": "107591e44a9aaf00921aa25e1ff6542570e2a7eb81536764c828f6646f2a8dd5",
+          "gzip_sha256": "37db0a9209668d0d3f222f09f32ce8aa8a18e237f6e37c798a47aa3489aa775c",
+          "raw_bytes": 4664,
+          "gzip_bytes": 1553
+        },
+        {
+          "file": "config.ini.gz",
+          "raw_sha256": "f1a7ead32c42c2e40960f52d56889f4cd207c75cf02fec2ff28e79e4a50a7580",
+          "gzip_sha256": "15a1e462feb7efe48968ecf4325eb2c2140bc388691c46bf1a4c6510410bd4d2",
+          "raw_bytes": 15083,
+          "gzip_bytes": 2504
+        },
+        {
+          "file": "config.json.gz",
+          "raw_sha256": "2a626d588575926ec093916d3ec843a39ce3cc0f556776b052bbbd616cb950ef",
+          "gzip_sha256": "e6a2341fe4d2a762b0a5b56ea4f3c061da5e43dfe6d4fd67271228ae09850a52",
+          "raw_bytes": 35219,
+          "gzip_bytes": 3368
+        },
+        {
+          "file": "latency_rows.txt.gz",
+          "raw_sha256": "515e983f938b8d15e0d6602853ebc69763e4b4636b4fce2a022840d6d2ad74cb",
+          "gzip_sha256": "37b321eacc58525b4a4ca7af366195ddab87b901aaee2092e4a4a354632e1633",
+          "raw_bytes": 165140322,
+          "gzip_bytes": 26940521
+        },
+        {
+          "file": "stats.txt.gz",
+          "raw_sha256": "64ae8dddf7ca676682a8543d494beef225620b33f70955e5ce3f9c250aa656be",
+          "gzip_sha256": "b14bfc4d20c07914c722e0e9741695a02c6cc4352e6508f5c45563e5893eac15",
+          "raw_bytes": 215047,
+          "gzip_bytes": 17396
+        },
+        {
+          "file": "stderr.txt.gz",
+          "raw_sha256": "db8301c6c4713eea00ee7e1d49622adab1601f18f21e09c2931545930de48abd",
+          "gzip_sha256": "d25cb0fa7ba24c2ba860273368f34f613e696f659eb08213fdd248da07c71544",
+          "raw_bytes": 2820283,
+          "gzip_bytes": 195972
+        },
+        {
+          "file": "stdout.txt.gz",
+          "raw_sha256": "044e25c1e261064dba29805a4975e3aca48dc6fba7a9a8b2709efdee14e49031",
+          "gzip_sha256": "d2b46f30a6016462443afedafc2ee03564d12ddad230e7c55f4d3b5337064abd",
+          "raw_bytes": 1076,
+          "gzip_bytes": 501
+        }
+      ]
+    },
+    {
+      "id": "tr3-zstd-2048-rotated",
+      "profile": "tr3",
+      "codec": "zstd",
+      "block_size": 2048,
+      "timing": "rotated",
+      "experiment": "fleet",
+      "state": "terminal_zero",
+      "trace_sha256": "3807b9a21b8c76ffa27acd880c85498862f8c65dd8b4196bd72b0e1c72aa5a99",
+      "command": [
+        "/home/runner/work/cold-queue/cold-queue/gem5.opt",
+        "--outdir=/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-zstd-2048-rotated",
+        "/home/runner/work/cold-queue/cold-queue/upstream/ae_reproduce_scripts/gem5_sim_config.py",
+        "--trace-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/traces/zstd-2048-rotated.txt",
+        "--output-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-zstd-2048-rotated/latency_rows.txt",
+        "--block-size",
+        "2048",
+        "--experiment",
+        "fleet"
+      ],
+      "expected_requests": 2090384,
+      "returncode": 0,
+      "metrics": {
+        "requests": 2090384,
+        "completed": 2090378,
+        "missing": 6,
+        "completion_fraction": "0.9999971297139664291345513552",
+        "full_primary_eligible": false,
+        "source_completion_eligible": true,
+        "completion_marker": false,
+        "max_tick_marker": true,
+        "latency_sum_ns": "377439812.27",
+        "mean_latency_ns": "180.5605552058048831359687100",
+        "p95_latency_ns": "518.00",
+        "p99_latency_ns": "664.00",
+        "hits": 1203216,
+        "misses": 887162,
+        "memory_read_bytes": 646808480,
+        "controller_bytes": {
+          "0": 187713312,
+          "1": 162926848,
+          "2": 152949504,
+          "3": 143218816
+        },
+        "bandwidth_inflation": "4.834715300294970574699886815",
+        "zero_latency_rows": 30
+      },
+      "elapsed_seconds": 336.7033607870003,
+      "evidence_files": [
+        {
+          "file": "citations.bib.gz",
+          "raw_sha256": "107591e44a9aaf00921aa25e1ff6542570e2a7eb81536764c828f6646f2a8dd5",
+          "gzip_sha256": "37db0a9209668d0d3f222f09f32ce8aa8a18e237f6e37c798a47aa3489aa775c",
+          "raw_bytes": 4664,
+          "gzip_bytes": 1553
+        },
+        {
+          "file": "config.ini.gz",
+          "raw_sha256": "7e85ef783592aefc969f8528545f91ab59b1fa8c173b659e66375c8cb2e6ae87",
+          "gzip_sha256": "3286100ae8891852eb4b75bf7a105f4845a59b5e5e1bad5a4f810fa6b2e61ddb",
+          "raw_bytes": 15081,
+          "gzip_bytes": 2503
+        },
+        {
+          "file": "config.json.gz",
+          "raw_sha256": "db395e9f52da47c9df90c1bf6f6697bb194d9a2738217037a1972f40674d3f57",
+          "gzip_sha256": "de42835313dde704dfa42392905e0dbb40228b4d90e53ed3694666265b8d04e7",
+          "raw_bytes": 35217,
+          "gzip_bytes": 3367
+        },
+        {
+          "file": "latency_rows.txt.gz",
+          "raw_sha256": "2717125a20fa11f084502d791bfed66b31df5ffa5da9d2e040a7633b3703bba8",
+          "gzip_sha256": "7fee0ff23c9891cbd4a1853e37b5a34ad168c3a6f110ce622c327ce95b06538f",
+          "raw_bytes": 165140322,
+          "gzip_bytes": 26926861
+        },
+        {
+          "file": "stats.txt.gz",
+          "raw_sha256": "43962819df456cd8ead058108f2e28a7589de2a6fa817336623d54dacd3b7928",
+          "gzip_sha256": "10df9c722fbbba1d438dc5d464832c433156c1acfe02aca06bb7717fc68c36cd",
+          "raw_bytes": 215047,
+          "gzip_bytes": 17396
+        },
+        {
+          "file": "stderr.txt.gz",
+          "raw_sha256": "dcd32efc92bd95c9a325f43741037c8c223b6880aee08feeed7eda04f3924c4a",
+          "gzip_sha256": "20fe5f408d5b10c7727c06335db19f3ca09635ed0c8bcf33ce14049c6a447028",
+          "raw_bytes": 2824840,
+          "gzip_bytes": 196864
+        },
+        {
+          "file": "stdout.txt.gz",
+          "raw_sha256": "df98dafc049eed44754d296450d3a0988138cfcd7b1e96da03c98c18f1bdc741",
+          "gzip_sha256": "6852cd5cb6b6dea022b9ff6288eb7ffdb7a14dc6034a1c551a887a4aac818c59",
+          "raw_bytes": 1072,
+          "gzip_bytes": 499
+        }
+      ]
+    },
+    {
+      "id": "tr3-zstd-4096-original",
+      "profile": "tr3",
+      "codec": "zstd",
+      "block_size": 4096,
+      "timing": "original",
+      "experiment": "fleet",
+      "state": "terminal_zero",
+      "trace_sha256": "9783b24b91e259fec27e964ef5ebd720bbfe0e6926bed02b90289e547040e4c3",
+      "command": [
+        "/home/runner/work/cold-queue/cold-queue/gem5.opt",
+        "--outdir=/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-zstd-4096-original",
+        "/home/runner/work/cold-queue/cold-queue/upstream/ae_reproduce_scripts/gem5_sim_config.py",
+        "--trace-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/traces/zstd-4096-original.txt",
+        "--output-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-zstd-4096-original/latency_rows.txt",
+        "--block-size",
+        "4096",
+        "--experiment",
+        "fleet"
+      ],
+      "expected_requests": 2090384,
+      "returncode": 0,
+      "metrics": {
+        "requests": 2090384,
+        "completed": 2090371,
+        "missing": 13,
+        "completion_fraction": "0.9999937810469272631248612695",
+        "full_primary_eligible": false,
+        "source_completion_eligible": true,
+        "completion_marker": false,
+        "max_tick_marker": true,
+        "latency_sum_ns": "412103428.49",
+        "mean_latency_ns": "197.1436785575383508477681713",
+        "p95_latency_ns": "716.00",
+        "p99_latency_ns": "1052.00",
+        "hits": 1458910,
+        "misses": 631461,
+        "memory_read_bytes": 875799928,
+        "controller_bytes": {
+          "0": 236496248,
+          "1": 222274560,
+          "2": 213544704,
+          "3": 203484416
+        },
+        "bandwidth_inflation": "6.546385246925067368424074004",
+        "zero_latency_rows": 44
+      },
+      "elapsed_seconds": 342.0073452290003,
+      "evidence_files": [
+        {
+          "file": "citations.bib.gz",
+          "raw_sha256": "107591e44a9aaf00921aa25e1ff6542570e2a7eb81536764c828f6646f2a8dd5",
+          "gzip_sha256": "37db0a9209668d0d3f222f09f32ce8aa8a18e237f6e37c798a47aa3489aa775c",
+          "raw_bytes": 4664,
+          "gzip_bytes": 1553
+        },
+        {
+          "file": "config.ini.gz",
+          "raw_sha256": "064f95a33d4c5d1cab821c934a02e0120f7c35c60b4b878280af04d4f3b12598",
+          "gzip_sha256": "8520213cca067634557fa3fda01f2caff12a1a98556fcdd99095c4c8cbfc06d9",
+          "raw_bytes": 15083,
+          "gzip_bytes": 2502
+        },
+        {
+          "file": "config.json.gz",
+          "raw_sha256": "3ee663f85942efb23e523053874de31976c2678a62f0489ee7959bb11f9d2f46",
+          "gzip_sha256": "7e6cba171131ea1ea2c3b94b055283d61c2d598f441da491bbc4661e755b3e7a",
+          "raw_bytes": 35219,
+          "gzip_bytes": 3372
+        },
+        {
+          "file": "latency_rows.txt.gz",
+          "raw_sha256": "5170b23f9b52f42742972450c1f8ef97a4de23e9a7bb1135ca6e904a4807e146",
+          "gzip_sha256": "c2e2d8716d29b7e95574968f8b725b2d4f0d24ad05b16a600fa48612022f4a1f",
+          "raw_bytes": 165139769,
+          "gzip_bytes": 26850800
+        },
+        {
+          "file": "stats.txt.gz",
+          "raw_sha256": "56f9e35442bd54ce138422cf201c1869f1b92880d5c437a87b6b486c4d3f1af3",
+          "gzip_sha256": "a8187f88da7c297fa65c061c8692fc21ef18d9eb0b39d2e6880b90292b119bb9",
+          "raw_bytes": 215047,
+          "gzip_bytes": 17652
+        },
+        {
+          "file": "stderr.txt.gz",
+          "raw_sha256": "728543b0d88dda78cbf825759778cbb9635ea59200d94a35bf6312ed97bbcc40",
+          "gzip_sha256": "06a63c969e91241d1842f6eb313689721417f27baea325fbbee23bc52f946b21",
+          "raw_bytes": 2519962,
+          "gzip_bytes": 188875
+        },
+        {
+          "file": "stdout.txt.gz",
+          "raw_sha256": "ec0a46f20fdc5567118a4baf2f9545292ce5ddaf0db0038f75e0174cd9939251",
+          "gzip_sha256": "c5b634dd5df1f85e16f8d49460890f4e82b933883ce6dd6a4ac14ff7fc72f675",
+          "raw_bytes": 1076,
+          "gzip_bytes": 500
+        }
+      ]
+    },
+    {
+      "id": "tr3-zstd-4096-rotated",
+      "profile": "tr3",
+      "codec": "zstd",
+      "block_size": 4096,
+      "timing": "rotated",
+      "experiment": "fleet",
+      "state": "terminal_zero",
+      "trace_sha256": "d35c10665b41e704c696cdf8766383e13feeecb0a373dff6e34be07a13bbd4b9",
+      "command": [
+        "/home/runner/work/cold-queue/cold-queue/gem5.opt",
+        "--outdir=/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-zstd-4096-rotated",
+        "/home/runner/work/cold-queue/cold-queue/upstream/ae_reproduce_scripts/gem5_sim_config.py",
+        "--trace-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/traces/zstd-4096-rotated.txt",
+        "--output-file",
+        "/home/runner/work/cold-queue/cold-queue/study-evidence/tr3/tr3-zstd-4096-rotated/latency_rows.txt",
+        "--block-size",
+        "4096",
+        "--experiment",
+        "fleet"
+      ],
+      "expected_requests": 2090384,
+      "returncode": 0,
+      "metrics": {
+        "requests": 2090384,
+        "completed": 2090371,
+        "missing": 13,
+        "completion_fraction": "0.9999937810469272631248612695",
+        "full_primary_eligible": false,
+        "source_completion_eligible": true,
+        "completion_marker": false,
+        "max_tick_marker": true,
+        "latency_sum_ns": "409090022.51",
+        "mean_latency_ns": "195.7021134095335229966355255",
+        "p95_latency_ns": "716.00",
+        "p99_latency_ns": "1052.00",
+        "hits": 1458910,
+        "misses": 631461,
+        "memory_read_bytes": 875798456,
+        "controller_bytes": {
+          "0": 236495736,
+          "1": 222274176,
+          "2": 213544448,
+          "3": 203484096
+        },
+        "bandwidth_inflation": "6.546374244093512587000106680",
+        "zero_latency_rows": 59
+      },
+      "elapsed_seconds": 343.3222031210007,
+      "evidence_files": [
+        {
+          "file": "citations.bib.gz",
+          "raw_sha256": "107591e44a9aaf00921aa25e1ff6542570e2a7eb81536764c828f6646f2a8dd5",
+          "gzip_sha256": "37db0a9209668d0d3f222f09f32ce8aa8a18e237f6e37c798a47aa3489aa775c",
+          "raw_bytes": 4664,
+          "gzip_bytes": 1553
+        },
+        {
+          "file": "config.ini.gz",
+          "raw_sha256": "ebf201466b54bd2c5ba843fb9ceab6e59569ef564f0fd8ad9ee9728702295c41",
+          "gzip_sha256": "c1b8c89610d5b24ca11872af28e2568c0d983124c2ef3f9cdc7156b132cb975f",
+          "raw_bytes": 15081,
+          "gzip_bytes": 2502
+        },
+        {
+          "file": "config.json.gz",
+          "raw_sha256": "9ae636c6284f7f7ab23cae257ab771efb938ca258a70238ed356e1c615357457",
+          "gzip_sha256": "44caff31dc8ffebfa0fb13fc58be31cd2152a451611c236babc3c8a8f96d7e54",
+          "raw_bytes": 35217,
+          "gzip_bytes": 3370
+        },
+        {
+          "file": "latency_rows.txt.gz",
+          "raw_sha256": "f5f3bc2dbd9c8c32ad27bd8dc1a19e04e5c4df41eea535f912d31841a271abb7",
+          "gzip_sha256": "a0628468a3625f901a5e81a49b876ecec5258622965829b613d0a19d8ebd9aa6",
+          "raw_bytes": 165139769,
+          "gzip_bytes": 26831000
+        },
+        {
+          "file": "stats.txt.gz",
+          "raw_sha256": "8fdd6f699c11157131073d2e1a68c9ebaaa47cc00e441cc4af90d0172726a829",
+          "gzip_sha256": "14a2f5f47c80f2b08908e19cc08d43e80c87307eca5eb07acad10c291d5bf82d",
+          "raw_bytes": 215047,
+          "gzip_bytes": 17662
+        },
+        {
+          "file": "stderr.txt.gz",
+          "raw_sha256": "2ed3075ec0351307b460ccbcb48fa56ee946fd86c2fe1b10e2c9520b62c6ae08",
+          "gzip_sha256": "011b903f19dc35c9922403e9d5839046b0163638c42dc0cf73431e29c252f89a",
+          "raw_bytes": 2558623,
+          "gzip_bytes": 188617
+        },
+        {
+          "file": "stdout.txt.gz",
+          "raw_sha256": "b2a3778d5d8edf6a90a774acc137234818f180efd26fa75d7174af3102513f23",
+          "gzip_sha256": "56ecf81db995282eccb62238b88a4137e470df18782a1b7d75d7d8d9bbff4c1b",
+          "raw_bytes": 1072,
+          "gzip_bytes": 500
+        }
+      ]
+    }
+  ],
+  "source_head": "c82e43ec01b447ff7b43205bbeb1674de0d5be17",
+  "manifest_sha256": "0aaeed84182ab6145d728c2bf1f76831cf21d98063c560f1d6908773d57d3d56",
+  "environment": {
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "python": "3.14.10 (main, Oct 26 2026, 14:19:15) [GCC 13.3.0]",
+    "github_run_id": "49699129001"
+  },
+  "generation_command": [
+    "/opt/hostedtoolcache/Python/3.14.10/x64/bin/python",
+    "synthesize_traces.py",
+    "--reconstruct",
+    "tr3",
+    "--block_sizes",
+    "1024,2048,4096",
+    "--algorithms",
+    "lz4,zstd",
+    "--no-cache"
+  ],
+  "generation_returncode": 0,
+  "input_archives": [
+    {
+      "file": "lz4-1024-original.txt.gz",
+      "raw_sha256": "e9f79b3246b6b043f1273d56aebd0b184a82e1f40a7b76ff4566a00338f0be43",
+      "gzip_sha256": "b1bcf1073cdd72c87f38839e60398105b1add1b014e2ca7d644ab95645ff61ee",
+      "raw_bytes": 75833215,
+      "gzip_bytes": 20771178
+    },
+    {
+      "file": "lz4-1024-rotated.txt.gz",
+      "raw_sha256": "68c468703dbd01e05433b4632b04bd62817c862a5ec49b67f49dae3d460d1af7",
+      "gzip_sha256": "5667264f6cf049f69a99f940df12505618758892045e0070db2979ba82ad4797",
+      "raw_bytes": 75840124,
+      "gzip_bytes": 20774795
+    },
+    {
+      "file": "lz4-2048-original.txt.gz",
+      "raw_sha256": "e91692aa8f42c6e255a56789947833eac81b92c5c39108d80e7fd6abe811c55b",
+      "gzip_sha256": "ac8be024b86fe7d38d85dbb6aefac12497f4a190abf9c89d609b48e6ad1c19ff",
+      "raw_bytes": 77856479,
+      "gzip_bytes": 21497143
+    },
+    {
+      "file": "lz4-2048-rotated.txt.gz",
+      "raw_sha256": "e1d1701fc744426ff798d0a9d4492c891a9663357c3d9164d0022581a80256c0",
+      "gzip_sha256": "79539c75ff586238f93a32e6b860e43c6f1f5e2313cdeda64765221249aebb1b",
+      "raw_bytes": 77863388,
+      "gzip_bytes": 21499882
+    },
+    {
+      "file": "lz4-4096-original.txt.gz",
+      "raw_sha256": "942908b34f0c5cfc32c258f917d6662545992c60c9521ff7ef4c42712f43deac",
+      "gzip_sha256": "d81b5469dddcf2f7861227f0d09d16b0b49ff068b3bba620a36f93c8fbb66c5a",
+      "raw_bytes": 77959310,
+      "gzip_bytes": 21959372
+    },
+    {
+      "file": "lz4-4096-rotated.txt.gz",
+      "raw_sha256": "22ba7f059a441dadf5f3d961b8c7532d99bbd3ae14de82136168597be52f5884",
+      "gzip_sha256": "734233fb40035802f1846f375bdfc0b0efb8d86db8531c8172ef6b15b4a38db3",
+      "raw_bytes": 77966219,
+      "gzip_bytes": 21962415
+    },
+    {
+      "file": "zstd-1024-original.txt.gz",
+      "raw_sha256": "cf0aec87f49355e6c5ecb8430e4ae77c8d1b435956015a979204fe494de34008",
+      "gzip_sha256": "b39b9260a16a6b7680f73702fe20af613bd0b2ef56e159313506209917466ace",
+      "raw_bytes": 77825375,
+      "gzip_bytes": 21421873
+    },
+    {
+      "file": "zstd-1024-rotated.txt.gz",
+      "raw_sha256": "24ede56fdb0c0b4f7ae25eba18d9a8c742dfa1ef479b941bdf20bf03e8c5e889",
+      "gzip_sha256": "6ce0cb7ed36c67c3c58967e8ef8f07ede965a674f08121097b8b3f8f4c75a617",
+      "raw_bytes": 77832284,
+      "gzip_bytes": 21424913
+    },
+    {
+      "file": "zstd-2048-original.txt.gz",
+      "raw_sha256": "f1f5d03710e2d5f2a866561a1831e348383caa684debce6ea17d001357bfc888",
+      "gzip_sha256": "63601f61253597122d4266fb791c42fd1cab37036f7bed844bc989484f030b5e",
+      "raw_bytes": 77861004,
+      "gzip_bytes": 21973180
+    },
+    {
+      "file": "zstd-2048-rotated.txt.gz",
+      "raw_sha256": "3807b9a21b8c76ffa27acd880c85498862f8c65dd8b4196bd72b0e1c72aa5a99",
+      "gzip_sha256": "c4e482ea4ecf1533d2218ee88d0afe4b6f107c1ea5616d1a47d81ab1cb271e3a",
+      "raw_bytes": 77867913,
+      "gzip_bytes": 21976694
+    },
+    {
+      "file": "zstd-4096-original.txt.gz",
+      "raw_sha256": "9783b24b91e259fec27e964ef5ebd720bbfe0e6926bed02b90289e547040e4c3",
+      "gzip_sha256": "d4f18d35626d87ed0545b2f7d4035a2403edd82dfc292dc5f2e3cbeeefe4562a",
+      "raw_bytes": 77905662,
+      "gzip_bytes": 22387140
+    },
+    {
+      "file": "zstd-4096-rotated.txt.gz",
+      "raw_sha256": "d35c10665b41e704c696cdf8766383e13feeecb0a373dff6e34be07a13bbd4b9",
+      "gzip_sha256": "e783b56a6c94f38f4ef652afadd8befcdfae7df44533dc12effb6c871127f084",
+      "raw_bytes": 77912571,
+      "gzip_bytes": 22389085
+    }
+  ]
+}

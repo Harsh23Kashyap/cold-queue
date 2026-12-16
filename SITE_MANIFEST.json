@@ -1,0 +1,11 @@
+{
+  "files": {
+    "app.js": "a6cd33fd65d34e24d3cbe85e02f193b854db34fb40dfa34744ef6795f92a2374",
+    "evidence.json": "5ac2a138baf7cf2fe2f06246fc8e38017a2fcc24542f6eb6e9319cec21d26744",
+    "gaps.js": "e6897dc86a19448199764dc61872bb01d4c241eed67271f8b40087f60df6f9e0",
+    "index.html": "ce6a1b9c19d20b6a9da52d634a8b02fb8f4a19c9704dd6abfdb50aecb8b68bd9",
+    "integrity.js": "fa37747da7317e6385ed6640cf21b25fdda41511dcafe1af7071d204056dcb5a",
+    "presentation.js": "f49641658329df7f3e39d4cc18bb6de6db9314e47247a678c3ff6499be2f45f1",
+    "style.css": "25b3c06b179b2722f0bc19339b0106e725ffbe833bf6c7129506ad7c0260ae4f"
+  }
+}

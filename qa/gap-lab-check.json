@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "authored_cases": 203,
+  "invalid_cases_rejected": 7,
+  "all_values_exact_integer_checked": true,
+  "source_trace_execution": false
+}

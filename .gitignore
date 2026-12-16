@@ -1,12 +1,3 @@
-upstream/
-platform-evidence/
 __pycache__/
-*.pyc
-
-study-evidence/
-environment-evidence/
-qa/
-gem5.opt
-*_PREFLIGHT.json
-ROTATION_PREFLIGHT.json
-PARSER_PREFLIGHT.json
+_site/
+.DS_Store

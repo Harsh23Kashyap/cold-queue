@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "profiles": [
+    {
+      "profile": "tr7",
+      "metrics_recomputed": 12,
+      "archives_verified": 96,
+      "timing_pairs_verified": 6,
+      "state": "terminal_all_attempted"
+    },
+    {
+      "profile": "tr8",
+      "metrics_recomputed": 12,
+      "archives_verified": 96,
+      "timing_pairs_verified": 6,
+      "state": "terminal_all_attempted"
+    }
+  ],
+  "no_scientific_rerun": true,
+  "original_primary": "incomplete_no_survivor_average",
+  "collection": "separate_prospective_unrun_only_followup"
+}
