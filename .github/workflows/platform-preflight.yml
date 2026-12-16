@@ -20,6 +20,14 @@ jobs:
         run: |
           git clone https://github.com/google-systems-research/cold-memory-model.git upstream
           git -C upstream checkout c82e43ec01b447ff7b43205bbeb1674de0d5be17
+      - name: Permit sparse simulated address space on this disposable runner
+        run: |
+          mkdir -p platform-evidence
+          cat /proc/meminfo > platform-evidence/meminfo-before.txt
+          sysctl vm.overcommit_memory vm.overcommit_ratio > platform-evidence/overcommit-before.txt
+          sudo sysctl -w vm.overcommit_memory=1
+          sysctl vm.overcommit_memory vm.overcommit_ratio > platform-evidence/overcommit-after.txt
+          ulimit -a > platform-evidence/process-limits.txt
       - name: Check binary and twelve authored requests
         run: python platform_preflight.py
       - name: Preserve first attempt including failures
